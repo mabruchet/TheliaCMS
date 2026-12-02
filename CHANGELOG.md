@@ -7,6 +7,8 @@ this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 
 ## [Unreleased]
 
+## [2.43.0] - 2026-12-02
+
 ### Added
 
 - **A component of the theme can document a prop as `url`.** `{# @prop href url
