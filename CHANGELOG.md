@@ -7,6 +7,16 @@ this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 
 ## [Unreleased]
 
+### Fixed
+
+- **The components of a theme are named in the language of the back office.**
+  The dialog that adds a section and the column of the sections listed the
+  name of a component of the theme as its source gives it ("Hero Base") and
+  left its line in English, whatever keys the theme shipped in its `theliacms`
+  catalogue: `SectionChoices` asked the Thelia translator, which does not read
+  the catalogue of the theme. It now asks the `translator` service, as the
+  forms of the sections do. A name with no key stays as it was.
+
 ## [2.42.4] - 2026-11-26
 
 ### Fixed
