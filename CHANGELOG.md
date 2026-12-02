@@ -7,6 +7,8 @@ this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 
 ## [Unreleased]
 
+## [2.42.5] - 2026-12-02
+
 ### Fixed
 
 - **The components of a theme are named in the language of the back office.**
